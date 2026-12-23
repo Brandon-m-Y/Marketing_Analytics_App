@@ -11,6 +11,8 @@
 
 🔗 [**Try the Live Demo →**](https://marketingseg.streamlit.app/)
 
+By Brandon Ytuarte, founder of [BMY Analytics](https://bmyanalytics.com), which builds data pipelines and warehouses for small businesses in Hamilton, Ohio, and across the U.S.
+
 ---
 
 ## Table of Contents
