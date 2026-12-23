@@ -360,9 +360,9 @@ For organizations with strict compliance requirements (GDPR, CCPA, HIPAA), local
 
 ## About the Author
 
-**Brandon Ytuarte** — Data Analyst & Aspiring Data Scientist
+**Brandon Ytuarte**, data engineer and founder of [BMY Analytics](https://bmyanalytics.com)
 
-BMY Analytics is a portfolio project demonstrating an end-to-end data product built for real small-business use cases: privacy-respecting, open-source, and free.
+This app is an open-source project from BMY Analytics: an end-to-end data product built for real small-business use cases, privacy-respecting and free.
 
 [LinkedIn](https://www.linkedin.com/in/brandon-m-ytuarte/) • [GitHub](https://github.com/Brandon-m-Y) • [Live App](https://marketingseg.streamlit.app/)
 
